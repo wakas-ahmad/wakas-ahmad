@@ -34,7 +34,7 @@ Every price is a fixed quote agreed before work starts — no hourly meter, no s
 
 ## Experience
 
-- **Freelance Software Developer (2019–2024)** — WordPress builds & fixes, CRM management, PDF generator integrations
+- **Freelance Software Developer (2019–Present)** — WordPress builds & fixes, CRM management, PDF generator integrations
 - **Company software-engineering roles** — universities, a UK college, consultancies and service businesses; jobs portal and online attendance systems
 - **AI & testing** — AI/LLM features integrated into existing projects; product tester on test.io
 
