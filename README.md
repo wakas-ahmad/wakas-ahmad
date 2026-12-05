@@ -2,7 +2,7 @@
 
 **Software Engineer — I build and fix websites that businesses rely on.**
 
-WordPress rescue · Business websites · Custom portals · CRM support · AI/LLM integration · PDF automation
+PHP · Laravel · Django · React · Vue · SaaS · SPA · SQL · PaaS · WordPress · CRM · AI/LLM · PDF automation
 
 ### 👉 [See my portfolio with live websites and prices](https://wakas-ahmad.github.io/portfolio/)
 
@@ -14,11 +14,11 @@ Free first reply · Fixed price before I start · **Fix guarantee:** if I can't 
 
 | Service | Starting at |
 |---|---|
+| Web Apps, SaaS & Portals (Laravel · React/Vue · SQL) | **$499** |
 | WordPress Rescue & Fixes | **$49** |
 | Business Websites | **$299** |
 | PDF & Document Automation | **$149** |
 | AI & LLM Integration | **$299** |
-| Custom Portals & Web Apps | **$499** |
 | CRM Setup & Support | **$149** |
 
 Every price is a fixed quote agreed before work starts — no hourly meter, no surprise bills. Start with one small fix, see how I work, then scale up.
@@ -34,7 +34,7 @@ Every price is a fixed quote agreed before work starts — no hourly meter, no s
 
 ## Experience
 
-- **Freelance Software Developer (2019–Present)** — WordPress builds & fixes, CRM management, PDF generator integrations
+- **Freelance Software Developer (2019–Present)** — PHP/Laravel & Django backends, React/Vue front-ends, SaaS/SPA builds, SQL portals, WordPress builds & fixes, CRM management, PDF generator integrations
 - **Company software-engineering roles** — universities, a UK college, consultancies and service businesses; jobs portal and online attendance systems
 - **AI & testing** — AI/LLM features integrated into existing projects; product tester on test.io
 
